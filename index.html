@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<!-- THE FINAL CUT | Developer-friendly v21. Start with js/config.js. -->
+<html lang="en"><head>
+<!-- Browser title, description and sharing settings. -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Aryan Singh. An interactive film and editing portfolio.">
+<title>ARYAN SINGH — THE ARCHIVE</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta name="theme-color" content="#0b0908">
+
+
+
+
+</head>
+<body>
+<!-- ===== OPENING LOGO: replace assets/logo-full.webp if you want a new full logo. ===== -->
+<div class="brand-intro" id="brand-intro" aria-hidden="true">
+<div class="brand-frame"><img src="assets/logo-full.webp" alt=""></div><small> A FILM BY ARYAN SINGH</small></div>
+
+<!-- ===== NAVIGATION: labels and section anchors. Keep href and section IDs matched. ===== -->
+<header class="nav" id="chapter-nav"><a class="logo" href="#top" aria-label="Aryan Singh, home"><span class="nav-brand-icon" aria-hidden="true"><img src="assets/logo-nav.webp" alt=""></span><span class="nav-brand-name">ARYAN<span>.S</span><small>THE FINAL CUT</small></span></a>
+<nav class="navlinks" id="chapter-links" aria-label="Main navigation"><span class="nav-indicator" aria-hidden="true"></span><a href="#top" class="active" aria-current="location"><span class="nav-index">01</span> Intro</a><a href="#work"><span class="nav-index">02</span> Archive</a><a href="#about"><span class="nav-index">03</span> About</a><a href="#process"><span class="nav-index">04</span> Process</a><a href="#toolkit"><span class="nav-index">05</span> Toolkit</a><a href="#contact"><span class="nav-index">06</span> Contact</a></nav>
+<div class="nav-right">
+<div class="nav-chapter" aria-hidden="true"><span>NOW VIEWING</span><strong id="nav-count">01 / 06</strong></div><button type="button" class="sound-toggle" id="sound-toggle" aria-pressed="false" aria-label="Enable cinematic sound" title="Sound off — enable cinematic sound"><svg class="sound-off" aria-hidden="true" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z M16 9l5 6m0-6-5 6"/></svg><svg class="sound-on" aria-hidden="true" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></svg></button><button class="motion" id="motion-toggle" aria-pressed="false" aria-label="Pause motion" title="Pause motion">Pause motion</button><button class="nav-menu-toggle" id="nav-menu-toggle" type="button" aria-expanded="false" aria-controls="chapter-links"><span id="nav-mobile-label">01 / Intro</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button></div>
+<div class="progress" id="progress"></div></header>
+
+<!-- ===== DESKTOP 3D STAGE: rendered by main.js; hidden on mobile. ===== -->
+<div class="stage" id="stage" aria-hidden="true">
+<div class="stage-word" id="stage-word">FEEL.</div>
+<div class="stage-mark">CAM A / 24 FPS</div>
+<div class="stage-meter">35MM / VIRTUAL OPTICS</div>
+<div class="worldgrid"></div>
+<div class="orbit"></div><canvas id="lens"></canvas>
+<div class="hud"><span class="hud-label" id="hud-label">01 / THE OPTICS OF A STORY</span><span class="hud-time" id="hud-time">TC 00:00:00</span></div></div>
+
+<!-- ===== SIDE CHAPTER NAVIGATION ===== -->
+<nav class="rail" aria-label="Chapters"><a href="#top" aria-label="Intro"></a><a href="#work" aria-label="Work"></a><a href="#about" aria-label="About"></a><a href="#process" aria-label="Editing process"></a><a href="#toolkit" aria-label="Creative toolkit"></a><a href="#contact" aria-label="Contact"></a></nav>
+
+<!-- ===== MAIN PAGE CONTENT: edit headlines and introductory copy in the six sections below. ===== -->
+<main>
+
+<!-- ===== 01 INTRODUCTION: edit hero heading and introductory text here. ===== -->
+<section class="scene" id="top" data-side="right">
+<div class="scene-content">
+<div class="scene-num">01 / INTRODUCTION</div>
+<div class="eyebrow mono">Aryan Singh — Editor / Visual storyteller</div>
+<h1>CUT<span class="outline">TO</span><span class="last">FEEL.</span></h1>
+<p class="lead">I edit for the feeling that lingers after the last frame. A collection of stories, shaped by rhythm, colour and motion.</p>
+<div class="actions"><a class="cta" href="#work">Enter the film <span>↘</span></a><button class="secondary" id="showreel">▶ &nbsp; Showreel</button><button type="button" class="replay-opening" id="replay-opening">↻ Replay opening</button></div>
+<div class="timeline" id="timeline" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="timeline-label mono">V1 / A1 &nbsp; · &nbsp; Scroll to move through the timeline</div>
+<div class="hero-meta"><span>INTERACTIVE FILM</span> / SCROLL OR SCRUB TO EXPLORE</div></div>
+<div class="scene-foot mono"><span>Independent creative / India</span><span>01 — 06 &nbsp; ↓</span></div>
+</section>
+
+<!-- ===== 02 PROJECT ARCHIVE: change videos, thumbnails and descriptions in js/config.js, not here. ===== -->
+<section class="scene right" id="work" data-side="left">
+<div class="scene-content">
+<div class="scene-num">02 / THE SCREENING ROOM</div>
+<h2 class="screen-title">The <em>archive.</em></h2>
+<div class="archive-intro">
+<p>A selection of stories shaped in the edit.</p><span class="archive-count">VOL. 01 / 05 FILMS</span></div>
+<div class="screening" id="screening" aria-label="Interactive project screening room">
+<div class="screen-top mono"><span><i></i> PROJECT REEL / 01</span><span id="screen-counter">01 / 05</span></div>
+<div class="screen-perspective"><button class="screen-display" id="screen-display" type="button" aria-label="Open project preview">
+<div class="screen-art" id="screen-art"></div><img id="screen-image" alt="" hidden>
+<div class="screen-matte"></div><span class="screen-corner tl"></span><span class="screen-corner tr"></span><span class="screen-corner bl"></span><span class="screen-corner br"></span><span class="screen-overlay mono" id="screen-overlay">CONCEPT FRAME</span><span class="screen-play">▶</span><span class="screen-rotate mono">PREVIEW ↗</span></button></div>
+<div class="screen-meta">
+<div><span class="mono screen-category" id="screen-category"></span>
+<h3 id="screen-name" aria-live="polite"></h3>
+<p id="screen-description"></p></div>
+<div class="screen-arrows"><button id="screen-prev" type="button" aria-label="Previous project">←</button><button id="screen-next" type="button" aria-label="Next project">→</button></div></div>
+<div class="screen-strip" id="screen-strip" aria-label="Choose a project"></div>
+<div class="screen-bottom mono"><span>← / → OR SWIPE TO EXPLORE</span><span>INDEX / 01—05</span></div></div>
+<p class="small-note screen-note"></p></div>
+<div class="scene-foot mono"><span>02 / Screening room</span><span>Scroll to continue ↓</span></div>
+</section>
+
+<!-- ===== 03 ABOUT ME: edit your biography and experience here. ===== -->
+<section class="scene" id="about" data-side="right">
+<div class="scene-content">
+<div class="scene-num">03 / THE EDITOR</div>
+<h2>More than<br><em>a cut.</em></h2>
+<p class="lead">I'm Aryan Singh, a video editor and visual storyteller. I work across YouTube content, event films, promotional edits and motion graphics, bringing sound, pacing and colour together. I'm also exploring visual effects.</p>
+<p class="editor-note">My approach: find the emotion first, then make every frame serve it.</p>
+<div class="skills"><span>Motion graphics</span><span>Colour grading</span><span>Sound design</span><span>Visual storytelling</span></div></div>
+<div class="scene-foot mono"><span>03 / Behind the timeline</span><span>Scroll to continue ↓</span></div>
+</section>
+
+<!-- ===== 04 EDITING PROCESS: content in creative-labs.js. ===== -->
+<section class="scene right" data-side="left" id="process">
+<div class="scene-content">
+<div class="scene-num">04 / INSIDE THE EDIT</div>
+<h2>From raw<br/><em>to rhythm.</em></h2>
+<p class="lead">A story is discovered in the edit. Explore the five stages of my creative process.</p>
+<div class="edit-lab" id="edit-lab">
+<div class="lab-top mono"><span>SEQUENCE / 05 STAGES</span><span id="process-count">01 / 05</span></div>
+<div class="edit-visual" aria-hidden="true">
+<div class="edit-grid"></div>
+<div class="edit-stack">
+<div class="edit-layer layer-a"></div>
+<div class="edit-layer layer-b"></div>
+<div class="edit-layer layer-c"></div>
+<div class="edit-layer layer-d"></div></div><span class="mono edit-mark" id="process-mark">01 / SOURCE</span></div>
+<div class="process-tabs" aria-label="Editing stages"><button type="button" data-step="0" aria-pressed="true">01 <span>Story</span></button><button type="button" data-step="1" aria-pressed="false">02 <span>Cut</span></button><button type="button" data-step="2" aria-pressed="false">03 <span>Sound</span></button><button type="button" data-step="3" aria-pressed="false">04 <span>Motion</span></button><button type="button" data-step="4" aria-pressed="false">05 <span>Finish</span></button></div>
+<div class="lab-copy" aria-live="polite">
+<h3 id="process-title">Find the story.</h3>
+<p id="process-desc">Review the material, identify the emotional thread and decide what the audience should feel.</p></div></div></div>
+<div class="scene-foot mono"><span>04 / From source to sequence</span><span>Scroll to continue ↓</span></div>
+</section>
+
+<!-- ===== 05 CREATIVE TOOLKIT: software descriptions in creative-labs.js. ===== -->
+<section class="scene" data-side="right" id="toolkit">
+<div class="scene-content">
+<div class="scene-num">05 / THE CREATIVE TOOLKIT</div>
+<h2>Tools are<br/><em>not limits.</em></h2>
+<p class="lead">Different instruments. One creative language. Explore the software behind my edits.</p>
+<div class="tool-lab">
+<div class="lab-top mono"><span>WORKSTATION / 05 TOOLS</span><span id="tool-count">01 / 05</span></div>
+<div class="tool-display">
+<div class="tool-orb" aria-hidden="true"><i></i><i></i><i></i><b id="tool-symbol">Fc</b></div>
+<div class="tool-copy" aria-live="polite">
+<div class="mono accent" id="tool-role">NONLINEAR EDITING</div>
+<h3 id="tool-name">Final Cut Pro</h3>
+<p id="tool-desc">Story assembly, pacing and fast editorial workflows.</p></div></div>
+<div class="tool-tabs" aria-label="Creative software"><button type="button" data-tool="0" aria-pressed="true"><b>Fc</b><span>Final Cut</span></button><button type="button" data-tool="1" aria-pressed="false"><b>Pr</b><span>Premiere</span></button><button type="button" data-tool="2" aria-pressed="false"><b>Ae</b><span>After Effects</span></button><button type="button" data-tool="3" aria-pressed="false"><b>Ps</b><span>Photoshop</span></button><button type="button" data-tool="4" aria-pressed="false"><b>Mo</b><span>Motion</span></button></div></div></div>
+<div class="scene-foot mono"><span>05 / The instruments of the edit</span><span>Scroll to continue ↓</span></div>
+</section>
+<!-- ===== 06 CONTACT: set email, phone and social links in js/config.js; form labels and options below. ===== -->
+<section class="scene right" data-side="left" id="contact">
+<div class="scene-content contact-content">
+<div class="scene-num">06 / THE NEXT FRAME</div>
+<div class="contact-eyebrow mono"><span></span> THE END IS A NEW BEGINNING</div>
+<h2 class="contact-title">Let's make<br>something <em>move.</em></h2>
+<p class="contact-lead">Have a story worth telling? Share your idea, and let's start with the first frame.</p>
+<!-- DIRECT CONTACT: edit email, phone and optional WhatsApp in js/config.js. -->
+<div class="direct-contact" id="direct-contact" hidden>
+  <div class="direct-contact-head mono"><span>DIRECT CONTACT</span><span>01 / CONNECT</span></div>
+  <div class="contact-actions" id="contact-actions"></div>
+  <p class="direct-contact-status" id="direct-contact-status" role="status" aria-live="polite"></p>
+</div>
+
+<!-- ===== GOOGLE FORM: configure googleFormUrl in js/config.js. ===== -->
+<div class="brief-panel google-form-panel" id="google-form-panel" hidden>
+  <div class="brief-head"><span class="mono">NEW PROJECT / ENQUIRY</span><span class="mono brief-index">GOOGLE FORMS</span></div>
+  <p class="google-form-intro">Tell me about your project. Submit your enquiry securely through Google Forms.</p>
+  <!-- Cinematic colour treatment is optional; original colours are always available. -->
+  <div class="google-form-toolbar">
+    <span class="mono google-form-theme-label" id="google-form-theme-label"></span>
+    <button type="button" id="google-form-theme-toggle" aria-pressed="false"></button>
+  </div>
+  <div class="google-form-frame" id="google-form-frame-wrap">
+    <!-- Google controls the form fields. The website filters only the rendered iframe. -->
+    <iframe id="google-contact-frame" title="Aryan Singh — project enquiry form" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+  <p class="google-form-footer">Having trouble loading the form? <a id="google-form-link" target="_blank" rel="noopener noreferrer">Open Google Form in a new tab ↗</a></p>
+</div>
+
+<!-- ===== LOCAL PROJECT ENQUIRY FALLBACK: shown if no Google Form URL is configured. ===== -->
+<form class="brief-panel" id="project-brief">
+<div class="brief-head"><span class="mono">NEW PROJECT / BRIEF</span><span class="mono brief-index">01:00:00:00</span></div>
+<div class="brief-grid">
+<label>Your name <span>*</span><input name="name" autocomplete="name" placeholder="Name" required maxlength="100"></label>
+<label>Email <span>*</span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="200"></label>
+<label>Project type<select name="type"><option value="Not decided">Select a project</option><option>Brand / commercial</option><option>YouTube video</option><option>Event / aftermovie</option><option>Motion graphics</option><option>Other</option></select></label>
+<label>Timeline<select name="timeline"><option>Flexible / not decided</option><option>Within a week</option><option>2–4 weeks</option><option>1–2 months</option></select></label>
+<label class="brief-wide">Tell me about your idea <span>*</span><textarea name="idea" rows="2" placeholder="The story, mood, or a reference link…" required maxlength="2500"></textarea></label>
+</div>
+<div class="brief-actions"><button class="cta" type="submit" id="brief-primary">Copy project brief <span aria-hidden="true">↗</span></button><button type="button" class="secondary brief-save" id="brief-save">Save .txt ↓</button></div>
+<p class="brief-note" id="brief-note">Your brief stays on your device. Copy or save it to share later.</p>
+<p id="brief-status" role="status" aria-live="polite"></p>
+</form>
+
+<!-- ===== END CREDITS: logo also unlocks the hidden scene. ===== -->
+<div class="contact-signature">
+<div class="brand-end"><button type="button" id="secret-mark" aria-label="Studio signature — activate three times for a hidden scene"><img alt="AS — Aryan Singh, video editor" height="695" loading="lazy" src="assets/logo-full.webp" width="820"/></button></div>
+<div class="signature-copy"><span class="mono">A FILM BY</span><strong>ARYAN SINGH</strong><span>Editing / Motion / Visual storytelling</span></div></div>
+<div class="footerline mono"><span>© <span id="year"></span> Aryan Singh</span><a href="#top">REWIND ↑</a><span>END / 06</span></div>
+</div>
+<div class="scene-foot mono"><span>06 / Final frame</span><span>Until the next cut.</span></div>
+</section>
+</main>
+<!-- ===== BOTTOM EDITING TIMELINE: labels and chapter IDs. ===== -->
+<aside class="dock" aria-label="Interactive editing timeline">
+<div class="dock-title"><span>SEQUENCE 01 / LIVE</span><strong>The Final Cut</strong></div>
+<div class="dock-main">
+<div class="dock-ruler"><span>00:00</span><span>00:12</span><span>00:24</span><span>00:36</span><span>00:48</span><span>01:00</span><span>01:12</span></div>
+<div class="dock-clips"><button class="clip active" data-scene="top" style="--clip-color:#51446e"><span>01 / </span>Intro</button><button class="clip" data-scene="work" style="--clip-color:#594034"><span>02 / </span>Work</button><button class="clip" data-scene="about" style="--clip-color:#334d50"><span>03 / </span>Editor</button><button class="clip" data-scene="process" style="--clip-color:#584331"><span>04 / </span>Process</button><button class="clip" data-scene="toolkit" style="--clip-color:#394d5e"><span>05 / </span>Tools</button><button class="clip" data-scene="contact" style="--clip-color:#4e4c32"><span>06 / </span>Credits</button></div>
+<div class="dock-track">
+<div class="dock-playhead" id="dock-playhead"></div><input id="scrubber" type="range" min="0" max="1000" value="0" aria-label="Scrub through portfolio"></div></div>
+<div class="director"><button id="director" aria-pressed="false">▶ Auto tour</button><span id="dock-time">00:00:00</span></div></aside>
+
+<!-- ===== PROJECT VIDEO POPUP: media is inserted by main.js. ===== -->
+<dialog aria-labelledby="modal-title" class="modal" id="modal">
+<div class="modal-top"><span class="mono accent" id="modal-category"></span><button aria-label="Close" class="close" id="close">×</button></div>
+<h3 id="modal-title"></h3>
+<div id="media"></div>
+<p id="modal-description"></p></dialog>
+<!-- EDIT FIRST: personal contact information, showreel and project videos. -->
+<script src="js/config.js"></script>
+<!-- CORE WEBSITE LOGIC -->
+<script src="js/main.js"></script>
+
+<!-- EDITING PROCESS AND TOOLKIT -->
+<script src="js/creative-labs.js"></script>
+
+<!-- CINEMATIC OPENING -->
+<script src="js/opening.js"></script>
+
+<!-- SOUND DESIGN -->
+<script src="js/sound.js"></script>
+
+
+<!-- ===== CAMERA CURSOR SVG: three visual states. ===== -->
+<div id="camera-focus-cursor" aria-hidden="true" data-mode="idle"><svg viewBox="0 0 58 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g class="focus-shape focus-idle"><path d="M11 20v-9h9M38 11h9v9M47 38v9h-9M20 47h-9v-9" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/><path d="M29 23v3m0 6v3m-6-6h3m6 0h3" stroke="#fff3d7" stroke-width="1"/><circle cx="29" cy="29" r="1.45" fill="currentColor"/></g>
+<g class="focus-shape focus-lock"><rect x="15" y="15" width="28" height="28" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M10 19v-9h9m20 0h9v9m0 20v9h-9m-20 0h-9v-9" stroke="currentColor" stroke-width="1.2"/><path d="m24 29 3.5 3.5 7-8" stroke="#fff3d7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="focus-shape focus-play"><circle cx="29" cy="29" r="25" fill="#100c09" fill-opacity=".93" stroke="currentColor" stroke-width="1.5"/><circle cx="29" cy="29" r="20.5" stroke="currentColor" stroke-opacity=".45" stroke-dasharray="2 4"/><path d="M25 21.5 37 29 25 36.5Z" fill="currentColor" stroke="#ffe7b5" stroke-width=".7" stroke-linejoin="round"/></g></svg></div>
+
+<!-- CAMERA-FOCUS CURSOR -->
+<script id="camera-cursor-script" src="js/cursor.js"></script>
+
+
+
+<!-- ===== HIDDEN BONUS SCENE: text tabs, commentary in easter-egg.js. ===== -->
+<dialog id="secret-cut" aria-labelledby="secret-title">
+ <div class="sc-top"><span>RESTRICTED REEL / 07 · BONUS FRAME</span><button type="button" class="sc-close" aria-label="Close director’s cut" autofocus>×</button></div>
+ <div class="sc-frame">
+<div class="sc-title"><small>YOU FOUND THE HIDDEN FRAME</small>
+<h2 id="secret-title">The director’s cut.</h2>
+<p>AS / BEHIND THE EDIT</p></div></div>
+ <div class="sc-content">
+<p>Every cut is a choice. Here are three ideas behind the edit — the moments between the frames.</p>
+  <div class="sc-tabs" role="group" aria-label="Explore editing principles"><button type="button" class="sc-tab" aria-pressed="true" data-secret="0">01 / RHYTHM</button><button type="button" class="sc-tab" aria-pressed="false" data-secret="1">02 / EMOTION</button><button type="button" class="sc-tab" aria-pressed="false" data-secret="2">03 / RESTRAINT</button></div>
+  <p id="secret-commentary" aria-live="polite">A cut changes the pace of a story. Sometimes holding a frame for one more beat can say more than another transition.</p>
+ </div>
+<div class="sc-bottom"><span>UNLOCKED / 01 OF 01</span><button type="button" class="sc-back">RETURN TO THE FILM ↗</button></div>
+</dialog>
+
+<!-- SECRET DIRECTOR'S CUT -->
+<script id="secret-cut-script" src="js/easter-egg.js"></script>
+
+</body></html>
