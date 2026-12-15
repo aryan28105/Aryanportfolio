@@ -63,8 +63,8 @@ const portfolio = {
             art: 'GYAN\nTHERAPY',
             background: 'radial-gradient(ellipse at 70% 30%,#3659b1,#152645 55%,#10131b)',
             color: '#c6d7ff',
-            thumbnail: 'https://drive.google.com/file/d/1NbPmqRyPFC5EZMzmJxX0a7UVpgtzMluw/view?usp=drive_link', // EDIT: image path, e.g. assets/amazon.webp
-            video: '' // EDIT: paste this project's video link here
+            thumbnail: '', // EDIT: image path, e.g. assets/amazon.webp
+            video: 'https://drive.google.com/file/d/1NbPmqRyPFC5EZMzmJxX0a7UVpgtzMluw/view?usp=drive_link' // EDIT: paste this project's video link here
         },
         {
             title: 'Amazon',
@@ -73,8 +73,8 @@ const portfolio = {
             art: 'AMAZON',
             background: 'radial-gradient(ellipse at 70% 20%,#977029,#42321c 45%,#17130d)',
             color: '#ffe6a5',
-            thumbnail: 'https://drive.google.com/file/d/1MEryaCcYOZNxFeLPX9f3Ej9furxKIn_c/view?usp=drive_link', // EDIT: image path, e.g. assets/amazon.webp
-            video: '' // EDIT: paste this project's video link here
+            thumbnail: '', // EDIT: image path, e.g. assets/amazon.webp
+            video: 'https://drive.google.com/file/d/1MEryaCcYOZNxFeLPX9f3Ej9furxKIn_c/view?usp=drive_link' // EDIT: paste this project's video link here
         },
         {
             title: 'Tech Start',
@@ -83,8 +83,8 @@ const portfolio = {
             art: 'TECH\nSTART',
             background: 'radial-gradient(ellipse at 40% 40%,#347b6f,#183b39 45%,#10191b)',
             color: '#a9ffdf',
-            thumbnail: 'https://drive.google.com/file/d/13SHH6XTEE80RsmRNROpxAt-iBiIL4F1E/view?usp=drive_link', // EDIT: image path, e.g. assets/amazon.webp
-            video: '' // EDIT: paste this project's video link here
+            thumbnail: '', // EDIT: image path, e.g. assets/amazon.webp
+            video: 'https://drive.google.com/file/d/13SHH6XTEE80RsmRNROpxAt-iBiIL4F1E/view?usp=drive_link' // EDIT: paste this project's video link here
         },
         
     ]
